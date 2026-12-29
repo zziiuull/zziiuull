@@ -51,7 +51,6 @@
 [![Resume-eng](https://img.shields.io/badge/Resume--eng-black?style=for-the-badge&logo=files&logoSize=auto&color=343a40)](https://drive.google.com/file/d/1rzXMQl63m39Em141mmIr9l-h6u6j33d_/view?usp=drive_link)
 [![Resume-pt](https://img.shields.io/badge/Resume--pt-black?style=for-the-badge&logo=files&logoSize=auto&color=343a40)](https://drive.google.com/file/d/1A5HZXuGJh7nMUNrg55E_Odo5eUSehIum/view?usp=drive_link)
 
-—
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zziiuull/zziiuull/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zziiuull/zziiuull/output/github-snake.svg" />
